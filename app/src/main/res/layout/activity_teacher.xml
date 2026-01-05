@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="25dp"
+    android:gravity="center_horizontal"
+    android:background="#F5F5F5">
+
+    <!-- App Logo -->
+    <ImageView
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@drawable/logo"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="TEACHER PORTAL"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#2E7D32"
+        android:layout_marginBottom="30dp"/>
+
+    <!-- Student Name Input -->
+    <EditText
+        android:id="@+id/studentInput"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Student Username (e.g. student1)"
+        android:background="#FFFFFF"
+        android:padding="10dp"
+        android:layout_marginBottom="15dp"/>
+
+    <!-- Label for Dropdown -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select Subject:"
+        android:layout_gravity="start"
+        android:layout_marginBottom="5dp"/>
+
+    <!-- Subject Spinner -->
+    <Spinner
+        android:id="@+id/subjectSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="#FFFFFF"
+        android:layout_marginBottom="30dp"/>
+
+    <!-- Button: Mark Present -->
+    <Button
+        android:id="@+id/presentBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="MARK PRESENT (+1)"
+        android:backgroundTint="#4CAF50"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- Button: Check Status (Formerly Absent Button) -->
+    <Button
+        android:id="@+id/absentBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CHECK CURRENT STATUS"
+        android:backgroundTint="#607D8B"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="30dp"/>
+
+    <!-- NEW: Reset Semester Button (Red) -->
+    <Button
+        android:id="@+id/resetAllBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="RESET SEMESTER (DELETE ATTENDANCE)"
+        android:backgroundTint="#D32F2F"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"/>
+
+</LinearLayout>
